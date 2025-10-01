@@ -1,0 +1,3 @@
+{"user_id":"u1","event_name":"page_view","page":"/home","ts":"2025-09-30 12:00:00"}
+{"user_id":"u2","event_name":"add_to_cart","page":"/product/1","ts":"2025-09-30 12:05:00"}
+{"user_id":"u3","event_name":"purchase","page":"/checkout","ts":"2025-09-30 12:10:00"}
